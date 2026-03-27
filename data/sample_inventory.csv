@@ -1,0 +1,6 @@
+hostname,ip,vendor,model,role,status,management_port,reverse_dns,notes
+core-sw-01,10.0.0.1,Cisco,C9300,core,reachable,22,core-sw-01.lab.local,
+dist-sw-01,10.0.10.1,Cisco,C9200,distribution,reachable,22,dist-sw-01.lab.local,
+fw-01,10.0.254.1,Fortinet,FortiGate,firewall,reachable,443,fw-01.lab.local,
+ap-01,10.0.20.15,Ubiquiti,UAP,access,reachable,443,ap-01.lab.local,
+cam-01,10.0.30.21,Hikvision,DS-2CD,iot,unreachable,80,,equipo sin respuesta en última verificación

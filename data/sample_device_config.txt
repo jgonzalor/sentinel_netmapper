@@ -1,0 +1,10 @@
+
+hostname core-sw-01
+ip ssh version 2
+service timestamps debug datetime msec
+!
+line vty 0 4
+ transport input ssh
+!
+ntp server 10.0.0.10
+snmp-server community private RO

@@ -1,0 +1,5 @@
+source,target,link,state,notes
+core-sw-01,dist-sw-01,Ten1/1 ↔ Ten1/1,up,
+core-sw-01,fw-01,Ten1/2 ↔ port1,up,
+dist-sw-01,ap-01,Gi1/0/24 ↔ eth0,up,
+dist-sw-01,cam-01,Gi1/0/10 ↔ eth0,down,revisar cableado
